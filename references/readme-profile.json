@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 246｜Neo-Constructivist Collage: reduces a photo to one core subject and rebuilds it as a conceptual poster in Neo-Constructivist collage — rectangles, circles, axes, grids, linear tracks and modular colour blocks set against the organic subject, a limited palette drawn from the photo (deep blue, lake teal, warm orange, coral red, off-white, charcoal, soft green), extreme asymmetric white space with the subject small, off-centre or cropped, paper texture, scan grain, halftone dots and slight misregistration, and a short title, note or number in a fine modern editorial typeface. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-246 or asks for constructivist, geometric collage or modernist conceptual poster design from a photo.",
-  "short_description": "新构成拼贴：把照片主体收成几何色块、结构线和极端留白的观念海报",
+  "short_description": "大色圆压底·构成主义拼贴·展览招贴：把照片主体收成几何色块、结构线和极端留白的观念海报",
   "zh-CN": {
-    "name": "新构成拼贴",
+    "name": "大色圆压底·构成主义拼贴·展览招贴",
+    "old_name": "新构成拼贴",
+    "open": "你拍过电塔和大桥吗？这款画风抽出照片里的硬骨架，背后压块彩圆，再拉几道细轴线。",
+    "points": [
+      {
+        "title": "弯楼梯探进了红圆里",
+        "text": "旋转楼梯那张，右下立着竖黑块和直角细线，楼梯却斜着探进红圆里。这么一探，底下的直角就不显得呆板。红圆接在楼梯尽头，眼睛也跟着往上走。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "满桥的车都不见了",
+        "text": "立交桥那张，路面印成一条条斑驳的黑带子，到两端散成细渣。满桥的车流都没画，弯来绕去的路自己成了图案，一眼就理得清。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "提示词里的「套印偏差」，管的是两层色块错开的边。像立交桥那张，砖红圆边上就露出一丝浅底。写时配着「半色调网点」一起用，平涂色块就有了老印刷感。",
+    "trick_prompt": "米白粗纸底的新构成主义拼贴，抽出主体黑白轮廓，背后压一枚原图提色的大圆，配细轴线、半色调网点和套印偏差。",
+    "when": "拍骨架清楚的建筑或工程照时用：高架桥、电塔、旋转楼梯、吊机。",
     "tagline": "把照片里的一个主体收成几何色块、结构线和大片留白组成的观念海报。",
     "look": "只留一个主体，用矩形、圆形、轴线、网格、线性轨道和模块色块重新拼成一张观念海报，让有机的主体和理性的几何互相碰撞，几何只用来强调比例和张力，不做装饰。颜色从照片里提炼，收成深蓝、湖水青、暖橙、珊瑚红、米白、灰黑、柔绿这类有限几种，靠冷暖和面积对比。主体可以很小、偏心、贴边或被裁切，四周大片留白；纸纹、扫描颗粒、半色调网点和轻微套印偏差带出旧印刷的手感。配一行细致的现代编辑字体标题、注释或编号。",
     "traits": ["新构成", "几何色块", "结构线", "极端留白", "编辑抽象", "模拟印刷"],
