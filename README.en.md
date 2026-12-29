@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 246｜Neo-Constructivist Collage
+# XXD Panel 246｜Big Colour Circle · Constructivist Collage · Exhibition Poster
 
 **Turns one subject into a conceptual poster of geometric colour blocks, structural lines and white space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Ever photographed a pylon or a big bridge? This style picks out the strong structural lines in a photo, places a bold colour circle behind them, then adds a few fine axis lines.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="The curved staircase reaches into the red circle"><br><strong>The curved staircase reaches into the red circle</strong><br>In the image of the spiral staircase, a black vertical block and fine right-angle lines stand at the lower right, while the staircase angles into the red circle. That reach keeps the right angles below from feeling stiff. The red circle picks up where the staircase ends, and your eye follows it upwards.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="The cars have disappeared from the bridge"><br><strong>The cars have disappeared from the bridge</strong><br>In the image of the interchange, the road surface becomes streaky black bands that dissolve into fine speckles at both ends. The cars are gone, leaving the winding roads to form a pattern that's easy to take in at a glance.</td>
+  </tr>
+</table>
+
+**Steal this trick:** “Print misregistration” in the prompt describes the way the edges of two colour blocks slip out of alignment. In the interchange image, a thin line of pale ground shows along the brick-red circle. Pair it with “halftone dots” and the flat colour blocks take on an old print feel.
+
+Copy this line:
+
+> Neo-Constructivist collage on warm ivory textured paper, extract the subject's black-and-white outline, place one large circle sampled from the original photo behind it, with fine axis lines, halftone dots and print misregistration.
+
+**When to use it:** Use it for photos of buildings or engineering with a clear structure: overpasses, power pylons, spiral staircases or cranes.
+
+**Formerly:** Neo-Constructivist Collage<br>**Keywords:** Neo-Constructivism · Geometric colour blocks · Structural lines · Extreme white space · Editorial abstraction · Analogue print
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 246 prompt.
 
-- **What it looks like:** A single subject remains, rebuilt as a conceptual poster from rectangles, circles, axes, grids, linear tracks and modular colour blocks, so the organic subject collides with rational geometry; the geometry sharpens proportion and tension and is never decoration. Colours are distilled from the photo into a few, such as deep blue, lake teal, warm orange, coral red, off-white, charcoal and soft green, balanced by warm-cool contrast and area. The subject may be small, off-centre, against the edge or cropped, with wide white space around it; paper texture, scan grain, halftone dots and slight misregistration give it an old-print feel. A short title, note or number is set in a fine modern editorial typeface.
-- **Keywords:** Neo-Constructivism · Geometric colour blocks · Structural lines · Extreme white space · Editorial abstraction · Analogue print
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

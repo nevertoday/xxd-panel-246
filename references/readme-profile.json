@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 246｜Neo-Constructivist Collage: reduces a photo to one core subject and rebuilds it as a conceptual poster in Neo-Constructivist collage — rectangles, circles, axes, grids, linear tracks and modular colour blocks set against the organic subject, a limited palette drawn from the photo (deep blue, lake teal, warm orange, coral red, off-white, charcoal, soft green), extreme asymmetric white space with the subject small, off-centre or cropped, paper texture, scan grain, halftone dots and slight misregistration, and a short title, note or number in a fine modern editorial typeface. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-246 or asks for constructivist, geometric collage or modernist conceptual poster design from a photo.",
+  "skill_description": "XXD Panel 246｜Big Colour Circle · Constructivist Collage · Exhibition Poster: reduces a photo to one core subject and rebuilds it as a conceptual poster in Neo-Constructivist collage — rectangles, circles, axes, grids, linear tracks and modular colour blocks set against the organic subject, a limited palette drawn from the photo (deep blue, lake teal, warm orange, coral red, off-white, charcoal, soft green), extreme asymmetric white space with the subject small, off-centre or cropped, paper texture, scan grain, halftone dots and slight misregistration, and a short title, note or number in a fine modern editorial typeface. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-246 or asks for constructivist, geometric collage or modernist conceptual poster design from a photo. Formerly Neo-Constructivist Collage.",
   "short_description": "大色圆压底·构成主义拼贴·展览招贴：把照片主体收成几何色块、结构线和极端留白的观念海报",
   "zh-CN": {
     "name": "大色圆压底·构成主义拼贴·展览招贴",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Neo-Constructivist Collage",
+    "name": "Big Colour Circle · Constructivist Collage · Exhibition Poster",
+    "old_name": "Neo-Constructivist Collage",
+    "open": "Ever photographed a pylon or a big bridge? This style picks out the strong structural lines in a photo, places a bold colour circle behind them, then adds a few fine axis lines.",
+    "points": [
+      {
+        "title": "The curved staircase reaches into the red circle",
+        "text": "In the image of the spiral staircase, a black vertical block and fine right-angle lines stand at the lower right, while the staircase angles into the red circle. That reach keeps the right angles below from feeling stiff. The red circle picks up where the staircase ends, and your eye follows it upwards.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "The cars have disappeared from the bridge",
+        "text": "In the image of the interchange, the road surface becomes streaky black bands that dissolve into fine speckles at both ends. The cars are gone, leaving the winding roads to form a pattern that's easy to take in at a glance.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "“Print misregistration” in the prompt describes the way the edges of two colour blocks slip out of alignment. In the interchange image, a thin line of pale ground shows along the brick-red circle. Pair it with “halftone dots” and the flat colour blocks take on an old print feel.",
+    "trick_prompt": "Neo-Constructivist collage on warm ivory textured paper, extract the subject's black-and-white outline, place one large circle sampled from the original photo behind it, with fine axis lines, halftone dots and print misregistration.",
+    "when": "Use it for photos of buildings or engineering with a clear structure: overpasses, power pylons, spiral staircases or cranes.",
     "tagline": "Turns one subject into a conceptual poster of geometric colour blocks, structural lines and white space.",
     "look": "A single subject remains, rebuilt as a conceptual poster from rectangles, circles, axes, grids, linear tracks and modular colour blocks, so the organic subject collides with rational geometry; the geometry sharpens proportion and tension and is never decoration. Colours are distilled from the photo into a few, such as deep blue, lake teal, warm orange, coral red, off-white, charcoal and soft green, balanced by warm-cool contrast and area. The subject may be small, off-centre, against the edge or cropped, with wide white space around it; paper texture, scan grain, halftone dots and slight misregistration give it an old-print feel. A short title, note or number is set in a fine modern editorial typeface.",
     "traits": ["Neo-Constructivism", "Geometric colour blocks", "Structural lines", "Extreme white space", "Editorial abstraction", "Analogue print"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "ネオ構成主義コラージュ",
-    "tagline": "写真の主役一つを、幾何学の色面と構造線、広い余白でできたコンセプトポスターにします。",
+    "name": "大きな色円を背に・構成主義コラージュ・展覧会ポスター",
+    "old_name": "ネオ構成主義コラージュ",
+    "open": "鉄塔や橋を撮ったことはありますか？この画風は、写真から構造の骨格を抜き出し、背後に色の円を置いて、細い軸線を何本か引きます。",
+    "points": [
+      {
+        "title": "曲がる階段が赤い円に入り込む",
+        "text": "螺旋階段の絵では、右下に縦長の黒い矩形と直角の細線が立ち、階段は斜めに赤い円へ入り込んでいます。こうして入り込むことで、下の直角が堅苦しく見えません。赤い円は階段の先につながり、目線も上へ導かれます。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "橋いっぱいの車が消えた",
+        "text": "立体交差の絵では、道路がかすれた黒い帯になり、両端で細かな粒へとほどけています。橋を埋め尽くす車の流れは描かず、曲がりくねる道路そのものを模様にしています。道筋がひと目でつかめます。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "プロンプトの「版ズレ」は、2つの色面の端がずれる様子を指します。立体交差の絵のように、レンガ色の円の縁から薄い地色がほんの少し見えます。「ハーフトーンドット」と一緒に使うと、ベタ塗りの色面に古い印刷の風合いが出ます。",
+    "trick_prompt": "生成り色の粗い紙を背景にした新構成主義コラージュ。主役の白黒の輪郭を抜き出し、元の写真から色を拾った大きな円を1枚、背後に置く。細い軸線、ハーフトーンドット、版ズレを加える。",
+    "when": "骨組みがはっきりした建築やインフラの写真を撮ったときに使います。高架橋、鉄塔、螺旋階段、クレーンに向いています。",
+    "tagline": "写真の中のひとつの主題を、幾何学的な色面、構造線、大きな余白で構成したコンセプトポスターに仕立てます。",
     "look": "主役を一つだけ残し、長方形、円、軸線、グリッド、直線の軌道、モジュール状の色面で組み直したコンセプトポスターにします。有機的な主役と理性的な幾何学がぶつかり合い、幾何学は比率と緊張を強めるためだけに使われ、飾りにはなりません。色は写真から抽出し、深い青、湖のような青緑、暖かいオレンジ、コーラルレッド、オフホワイト、チャコール、やわらかな緑などの限られた色にまとめ、寒暖と面積の対比で整えます。主役は小さくても、中心からずれても、端に寄っても、切れてもよく、まわりには広い余白。紙の質感、スキャンの粒子、網点、わずかな版ずれが古い印刷の手ざわりを添えます。繊細なモダンな編集書体で短いタイトル、注記、番号を入れます。",
-    "traits": ["ネオ構成主義", "幾何学の色面", "構造線", "極端な余白", "編集的抽象", "アナログ印刷"],
+    "traits": ["新構成主義", "幾何学的な色面", "構造線", "極端な余白", "エディトリアルな抽象表現", "印刷風"],
     "good": [
       "形のはっきりした一つの主役：塔、一本だけの木、人のシルエット、椅子",
       "文化的、象徴的な意味をもつもの：記念碑、橋、古い道具、貝殻",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "신구성주의 콜라주",
-    "tagline": "사진 속 주인공 하나를 기하학 색면, 구조선, 넓은 여백으로 된 개념 포스터로 바꿉니다.",
+    "name": "큰 색 원 · 구성주의 콜라주 · 전시 포스터",
+    "old_name": "신구성주의 콜라주",
+    "open": "철탑이나 다리를 찍어 본 적 있나요? 이 화풍은 사진 속 단단한 뼈대만 뽑아내고, 뒤에 색 원을 얹은 다음 가는 축선을 몇 줄 그어요.",
+    "points": [
+      {
+        "title": "휘어진 계단이 빨간 원 안으로",
+        "text": "나선형 계단 그림은 오른쪽 아래에 검은 직사각형과 직각의 가는 선이 서 있고, 계단은 비스듬히 빨간 원 안으로 파고들어요. 이렇게 파고드니 아래쪽 직각이 딱딱해 보이지 않아요. 빨간 원이 계단 끝에 이어져 시선도 위로 따라가요.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "다리 위 차들이 사라졌어요",
+        "text": "입체 교차로 그림은 도로가 얼룩진 검은 띠들로 찍혀 있고, 양끝으로 갈수록 잔 부스러기처럼 흩어져요. 도로 위 차량은 하나도 그리지 않았지만, 구불구불 얽힌 길이 그 자체로 무늬가 되어 한눈에 읽혀요.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "프롬프트의 '인쇄 어긋남'은 두 색면의 가장자리가 어긋나는 효과를 다뤄요. 입체 교차로 그림처럼 벽돌색 원 가장자리에 연한 바탕이 가늘게 드러나요. '하프톤 망점'과 함께 쓰면 평면 채색이 오래된 인쇄물처럼 보여요.",
+    "trick_prompt": "미색의 거친 종이 바탕에 신구성주의 콜라주, 주인공의 흑백 윤곽만 뽑아내고 뒤에 원본 사진에서 색을 딴 큰 원 하나를 얹기, 가는 축선, 하프톤 망점, 인쇄 어긋남",
+    "when": "뼈대가 또렷한 건축물이나 구조물 사진을 찍었을 때 써요: 고가도로, 철탑, 나선형 계단, 크레인.",
+    "tagline": "사진 속 한 대상을 기하학적 색면과 구조선, 넓은 여백으로 이루어진 콘셉트 포스터로 바꿔요.",
     "look": "주인공 하나만 남겨 사각형, 원, 축선, 격자, 직선 궤도, 모듈형 색면으로 다시 짠 개념 포스터로 만듭니다. 유기적인 주인공과 이성적인 기하학이 부딪치고, 기하학은 비례와 긴장을 살릴 뿐 장식이 되지 않습니다. 색은 사진에서 뽑아 짙은 파랑, 호수 같은 청록, 따뜻한 주황, 코랄 레드, 미색, 짙은 회색, 부드러운 초록처럼 몇 가지로 줄이고 따뜻함과 차가움, 면적의 대비로 균형을 잡습니다. 주인공은 작게, 중심에서 벗어나거나 가장자리에 붙거나 잘려도 되고 둘레에는 넓은 여백이 남습니다. 종이 결, 스캔 입자, 망점, 살짝 어긋난 인쇄가 옛 인쇄물의 손맛을 더합니다. 섬세한 현대 편집 서체로 짧은 제목이나 메모, 번호를 넣습니다.",
-    "traits": ["신구성주의", "기하학 색면", "구조선", "극단적 여백", "편집적 추상", "아날로그 인쇄"],
+    "traits": ["신구성주의", "기하학적 색면", "구조선", "극단적인 여백", "에디토리얼 추상", "인쇄물 느낌"],
     "good": [
       "형태가 분명한 주인공 하나: 탑, 홀로 선 나무, 사람의 실루엣, 의자",
       "문화적이거나 상징적인 의미가 있는 대상: 기념비, 다리, 오래된 도구, 조개껍데기",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "كولاج البنائية الجديدة",
-    "tagline": "يحوّل عنصراً واحداً من صورتك إلى ملصق مفاهيمي من كتل لونية هندسية وخطوط بنائية وفراغ أبيض واسع.",
+    "name": "دائرة كبيرة بلون قوي · كولاج بنائي · ملصق للمعارض",
+    "old_name": "كولاج البنائية الجديدة",
+    "open": "هل سبق أن صوّرت برج كهرباء أو جسراً كبيراً؟ يستخلص هذا الأسلوب البنية الواضحة من الصورة، ويضع خلفها دائرة بلون مستخرج من الصورة، ثم يرسم بضعة خطوط محورية رفيعة.",
+    "points": [
+      {
+        "title": "درج منحنٍ يدخل الدائرة الحمراء",
+        "text": "في صورة الدرج الحلزوني، يظهر إلى أسفل اليمين مستطيل أسود قائم وخط رفيع بزاوية قائمة، بينما يمتد الدرج قطرياً إلى داخل الدائرة الحمراء. بهذا الامتداد، لا تبدو الزاوية القائمة في الأسفل جامدة. وتأتي الدائرة الحمراء عند نهاية الدرج، فتتبعها العين صعوداً.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "السيارات على الجسر اختفت",
+        "text": "في صورة الجسر متعدد المستويات، طُبعت الطرق كأشرطة سوداء متآكلة، ثم تتلاشى عند الطرفين إلى آثار دقيقة. لم تُرسم السيارات التي تملأ الجسر؛ فالطرق المتعرجة نفسها صارت نقشاً، ويسهل فهمها من النظرة الأولى.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "«انزياح الطباعة المتراكبة» في الموجّه يضبط الحواف التي تنزاح فيها طبقتا اللون عن بعضهما. في صورة الجسر متعدد المستويات، يظهر عند حافة الدائرة القرميدية خيط رفيع من لون الخلفية الفاتح. وعند استخدامه مع «نقاط الهافتون»، تكتسب المساحات المسطحة إحساس الطباعة القديمة.",
+    "trick_prompt": "كولاج من الطراز البنائي الجديد على ورق خشن بلون عاجي، استخلاص محيط العنصر الرئيسي بالأبيض والأسود، دائرة كبيرة مستخرجة ألوانها من الصورة الأصلية خلفه، مع خطوط محورية رفيعة ونقاط الهافتون وانزياح الطباعة المتراكبة.",
+    "when": "يُستخدم عند تصوير مبانٍ أو منشآت هندسية ذات هياكل واضحة: جسر علوي، برج كهرباء، درج حلزوني، رافعة.",
+    "tagline": "يحوّل عنصراً واحداً في الصورة إلى ملصق مفاهيمي مؤلف من كتل هندسية ملوّنة وخطوط بنائية ومساحات واسعة من الفراغ.",
     "look": "يبقى عنصر واحد فقط، ويُعاد بناؤه ملصقاً مفاهيمياً من مستطيلات ودوائر ومحاور وشبكات ومسارات خطية وكتل لونية مقسّمة، فيتصادم العنصر العضوي مع الهندسة العقلانية؛ والهندسة هنا تُبرز النسبة والتوتر ولا تكون زينة أبداً. تُستخلص الألوان من الصورة في عدد قليل منها، مثل الأزرق الداكن والأزرق المخضر كلون البحيرة والبرتقالي الدافئ والأحمر المرجاني والأبيض المائل للصفرة والرمادي الفحمي والأخضر الناعم، وتتوازن بتباين الدافئ والبارد وبالمساحة. قد يكون العنصر صغيراً أو بعيداً عن المركز أو ملاصقاً للحافة أو مقتطعاً، وحوله فراغ أبيض واسع، ويضفي ملمس الورق وحبيبات المسح ونقاط الهافتون وانزياح الطباعة الطفيف إحساس المطبوعات القديمة. يُكتب عنوان قصير أو ملاحظة أو رقم بخط تحريري حديث دقيق.",
-    "traits": ["البنائية الجديدة", "كتل لونية هندسية", "خطوط بنائية", "فراغ أبيض شديد", "تجريد تحريري", "طباعة تناظرية"],
+    "traits": ["البنائية الجديدة", "كتل هندسية ملوّنة", "خطوط بنائية", "مساحات شاسعة من الفراغ", "تجريد تحريري", "محاكاة الطباعة"],
     "good": [
       "عنصر واحد واضح الشكل: برج، شجرة منفردة، ظلّ شخص، كرسي",
       "أشياء ذات ثقل ثقافي أو رمزي: نصب تذكاري، جسر، أداة قديمة، صدفة",
